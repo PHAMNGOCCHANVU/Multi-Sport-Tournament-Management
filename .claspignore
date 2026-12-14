@@ -1,0 +1,22 @@
+# Ignore everything by default, then whitelist valid GAS files inside rootDir (./src)
+**/**
+!**/appsscript.json
+!**/*.gs
+!**/*.js
+!**/*.html
+!**/*.css
+
+# Explicitly exclude non-GAS directories & files (in case rootDir is overridden)
+.git/**
+node_modules/**
+tests/**
+docs/**
+.vscode/**
+.idea/**
+*.md
+package.json
+package-lock.json
+vitest.config.*
+.clasp.json
+.clasp.json.example
+.gitignore

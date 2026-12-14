@@ -1,0 +1,23 @@
+# Dependencies & test artifacts
+node_modules/
+coverage/
+.vitest/
+
+# Google Apps Script / clasp local credentials & script binding
+.clasp.json
+.clasprc.json
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*.local
+docs/
